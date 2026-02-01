@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Completed Projects Slider</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="slider-container">
+        <div class="main-content">
+            <div class="left-panel">
+                <h1 class="main-heading">COMPLETED PROJECTS</h1>
+                <p class="company-description">
+                    Only a small part of the work performed by our company is presented on the site. 
+                    For 14 years on in the construction market we have made happy more than 1000 families
+                </p>
+                
+                <div class="project-details">
+                    <div class="detail-item">
+                        <span class="detail-label">CITY:</span>
+                        <span class="detail-value" id="city-value"></span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">APARTMENT AREA:</span>
+                        <span class="detail-value" id="area-value"></span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">REPAIR TIME:</span>
+                        <span class="detail-value" id="time-value"></span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">REPAIR COST:</span>
+                        <span class="detail-value" id="cost-value"></span>
+                    </div>
+                </div>
+
+                <div class="bottom-navigation">
+                    <button class="nav-arrow nav-arrow-left" id="prev-btn" aria-label="Previous slide">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="19" y1="12" x2="5" y2="12"/>
+                            <polyline points="12 19 5 12 12 5"/>
+                        </svg>
+                    </button>
+                    <div class="dots-container">
+                        <button class="dot" data-slide="0" aria-label="Slide 1"></button>
+                        <button class="dot" data-slide="1" aria-label="Slide 2"></button>
+                        <button class="dot" data-slide="2" aria-label="Slide 3"></button>
+                    </div>
+                    <button class="nav-arrow nav-arrow-right" id="next-btn" aria-label="Next slide">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                            <polyline points="12 5 19 12 12 19"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <nav class="top-navigation">
+                    <a href="#" class="nav-link" data-slide="0">ROSTOV-ON-DON, ADMIRAL</a>
+                    <a href="#" class="nav-link" data-slide="1">SOCHI THIEVES</a>
+                    <a href="#" class="nav-link" data-slide="2">ROSTOV-ON-DON PATRIOTIC</a>
+                </nav>
+                <img id="project-image" src="" alt="Project image" class="project-image">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
